@@ -184,7 +184,7 @@ py -3.12 -m venv .venv
 python -m pip install -e ".[dev]"            # runtime dependencies = []; dev = pytest only
 # fully offline alternative (no build isolation, no network):
 # python -m pip install --no-build-isolation --no-deps -e ".[dev]"
-python -m pytest -q                           # 242 passed, 2 skipped (Windows symlink-admin skips)
+python -m pytest -q                           # 246 passed, 2 skipped (Windows symlink-admin skips)
 # offline router/LLM coverage (no live calls):
 python -m pytest -q tests/test_llm_router.py tests/test_llm.py tests/test_groq_diagnostics.py
 ```
