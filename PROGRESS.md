@@ -433,3 +433,9 @@ Created `docs/BENCHMARK.md`, `docs/HACKATHON_COMPLIANCE.md`; updated README/AGEN
 `worktrees/`,temp harness; **demo/repo nested `.git` not copied**; **historical audit traces preserved
 byte-for-byte, not rewritten to sanitize paths**; `.agentware.toml` (safe) included. See
 `docs/HACKATHON_COMPLIANCE.md`.
+
+## Final submission verification (2026-11-30)
+- Editable installation: successful (`python -m pip install -e ".[dev]"`).
+- Full offline test suite: **246 passed, 2 skipped** (75.95s).
+- Git working tree was clean; published commit before this note: `6418b80`.
+- No application source or tests changed; existing historical entries and benchmark evidence were preserved.
