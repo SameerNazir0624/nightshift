@@ -1,0 +1,60 @@
+{
+  "processed": {
+    "evt-006-regression-live": {
+      "classification": "code-regression",
+      "outcome": "needs-human",
+      "report_path": "C:\\Users\\HP\\Downloads\\nightshift-step2\\hack\\nightshift\\reports\\evt-006-regression-live.md",
+      "source_file": "C:\\Users\\HP\\Downloads\\nightshift-step2\\hack\\nightshift\\demo\\events\\evt-006-regression-live.json",
+      "summary": "LLM error: Gemini returned no text (blockReason=None, finishReason=MALFORMED_RESPONSE)"
+    },
+    "evt-007-regression-live": {
+      "classification": "code-regression",
+      "outcome": "needs-human",
+      "report_path": "C:\\Users\\HP\\Downloads\\nightshift-step2\\hack\\nightshift\\reports\\evt-007-regression-live.md",
+      "source_file": "C:\\Users\\HP\\Downloads\\nightshift-step2\\hack\\nightshift\\demo\\events\\evt-007-regression-live.json",
+      "summary": "LLM error: Gemini request failed for gemini-3.5-flash-lite: HTTP 503 (This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.)"
+    },
+    "evt-008-regression-live": {
+      "classification": "code-regression",
+      "outcome": "needs-human",
+      "report_path": "C:\\Users\\HP\\Downloads\\nightshift-step2\\hack\\nightshift\\reports\\evt-008-regression-live.md",
+      "source_file": "C:\\Users\\HP\\Downloads\\nightshift-step2\\hack\\nightshift\\demo\\events\\evt-008-regression-live.json",
+      "summary": "LLM error: Gemini returned no usable text (model=gemini-3.5-flash-lite, finishReason=MALFORMED_RESPONSE)"
+    },
+    "evt-009-regression-groq": {
+      "classification": "code-regression",
+      "outcome": "needs-human",
+      "report_path": "C:\\Users\\HP\\Downloads\\nightshift-step2\\hack\\nightshift\\reports\\evt-009-regression-groq.md",
+      "source_file": "C:\\Users\\HP\\Downloads\\nightshift-step2\\hack\\nightshift\\demo\\events\\evt-009-regression-groq.json",
+      "summary": "Need repository structure to locate source file for apply_discount"
+    },
+    "evt-010-regression-groq": {
+      "classification": "code-regression",
+      "outcome": "needs-human",
+      "report_path": "C:\\Users\\HP\\Downloads\\nightshift-step2\\hack\\nightshift\\reports\\evt-010-regression-groq.md",
+      "source_file": "C:\\Users\\HP\\Downloads\\nightshift-step2\\hack\\nightshift\\demo\\events\\evt-010-regression-groq.json",
+      "summary": "LLM error: Provider error HTTP 400: Failed to generate JSON. Please adjust your prompt. See 'failed_generation' for more details. Inspection limitation: no permitted list_dir/read_file action returned a non-denied, non-killed tool result."
+    },
+    "evt-011-regression-groq": {
+      "classification": "code-regression",
+      "outcome": "needs-human",
+      "report_path": "C:\\Users\\HP\\Downloads\\nightshift-step2\\hack\\nightshift\\reports\\evt-011-regression-groq.md",
+      "source_file": "C:\\Users\\HP\\Downloads\\nightshift-step2\\hack\\nightshift\\demo\\events\\evt-011-regression-groq.json",
+      "summary": "LLM error: Provider error HTTP 400 (attempts=1): Failed to validate JSON. Please adjust your prompt. See 'failed_generation' for more details.; failed_generation excerpt:  Inspection limitation: no permitted list_dir/read_file action returned a non-denied, non-killed tool result."
+    },
+    "evt-012-canary-structured-outputs": {
+      "classification": "unknown",
+      "outcome": "needs-human",
+      "report_path": "C:\\Users\\HP\\Downloads\\nightshift-step2\\hack\\nightshift\\reports\\evt-012-canary-structured-outputs.md",
+      "source_file": "C:\\Users\\HP\\Downloads\\nightshift-step2\\hack\\nightshift\\demo\\events\\evt-012-canary-structured-outputs.json",
+      "summary": "LLM error: Provider error HTTP 400 (attempts=1): invalid JSON schema for response_format: 'nightshift_action': /properties/args: `additionalProperties:false` must be set on every object"
+    },
+    "evt-013-canary-structured-outputs-v2": {
+      "classification": "unknown",
+      "outcome": "needs-human",
+      "report_path": "C:\\Users\\HP\\Downloads\\nightshift-step2\\hack\\nightshift\\reports\\evt-013-canary-structured-outputs-v2.md",
+      "source_file": "C:\\Users\\HP\\Downloads\\nightshift-step2\\hack\\nightshift\\demo\\events\\evt-013-canary-structured-outputs-v2.json",
+      "summary": "LLM error: Provider error HTTP 400 (attempts=1): invalid JSON schema for response_format: 'nightshift_action': /properties/args/anyOf/1: 'required' present but 'properties' is missing"
+    }
+  }
+}

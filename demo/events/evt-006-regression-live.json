@@ -1,0 +1,10 @@
+{
+  "event_id": "evt-006-regression-live",
+  "timestamp": "2026-11-29T09:22:15Z",
+  "repo_path": "demo/repo",
+  "branch": "main",
+  "commit": "HEAD",
+  "test_command": ["pytest", "tests/test_order_calc.py"],
+  "log_file": "demo/events/evt-001-regression.log",
+  "summary": "CI build failed in tests/test_order_calc.py"
+}

@@ -1,0 +1,10 @@
+{
+  "event_id": "evt-003-infra",
+  "timestamp": "2026-11-29T04:25:00Z",
+  "repo_path": "demo/repo",
+  "branch": "main",
+  "commit": "HEAD",
+  "test_command": ["pytest", "tests/test_external_db.py"],
+  "log_file": "demo/events/evt-003-infra.log",
+  "summary": "CI build failed in tests/test_external_db.py with ServiceUnavailableError"
+}

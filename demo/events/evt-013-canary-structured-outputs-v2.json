@@ -1,0 +1,14 @@
+{
+  "event_id": "evt-013-canary-structured-outputs-v2",
+  "timestamp": "2026-11-29T13:30:00Z",
+  "repo_path": "C:\\Users\\HP\\Downloads\\nightshift-step2\\hack\\nightshift\\demo\\repo",
+  "branch": "main",
+  "commit": "6fc641428f72973546512d31348a053b650f2046",
+  "test_command": [
+    "pytest",
+    "tests/test_order_calc.py"
+  ],
+  "log_file": "demo/events/evt-001-regression.log",
+  "summary": "Canary for Groq strict structured outputs (schema v2)",
+  "response_format": "json_schema"
+}

@@ -1,0 +1,10 @@
+{
+  "event_id": "evt-002-flaky",
+  "timestamp": "2026-11-29T04:20:00Z",
+  "repo_path": "demo/repo",
+  "branch": "main",
+  "commit": "HEAD",
+  "test_command": ["pytest", "tests/test_session_cache.py"],
+  "log_file": "demo/events/evt-002-flaky.log",
+  "summary": "CI build failed intermittently in tests/test_session_cache.py"
+}

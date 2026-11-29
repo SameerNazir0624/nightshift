@@ -1,0 +1,52 @@
+﻿# secrets + kill switch (never committed)
+.env
+.env.*
+!.env.example
+.kill
+
+# virtualenv
+.venv/
+venv/
+ENV/
+
+# python caches / bytecode
+__pycache__/
+*.py[cod]
+*.pyc
+*.pyo
+
+# pytest
+.pytest_cache/
+.pytest-tmp/
+.pytest-tmp*/
+.pytest-tmp-*/
+.pytest-manual-*
+.pytest-fixes-*
+.pytest-tmp-release
+.pytest-tmp-workspace*
+*.egg-info
+.pytest_cache
+
+# packaging / install temp
+*.egg-info/
+build/
+dist/
+.pip-tmp/
+
+# generated worktrees + local milestones + temp
+worktrees/
+.milestone7/
+.tmp/
+.tmp*/
+*.tmp
+.nightshift-tmp*
+
+# editors / OS
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+
+# local machine-specific temp / logs (not source or evidence)
+*.log
+nightshift.log

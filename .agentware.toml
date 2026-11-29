@@ -1,0 +1,2 @@
+track = "developer-workflow"
+pitch = "An unattended on-call agent that diagnoses failed builds, proposes a safe fix on a branch, and knows when to stop."
