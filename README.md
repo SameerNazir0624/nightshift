@@ -56,7 +56,7 @@ To select Groq, set `LLM_PROVIDER=groq` and `GROQ_API_KEY` in your ignored local
 process environment. The default model is `openai/gpt-oss-120b`; `LLM_MODEL` can override it. The
 request timeout remains `LLM_REQUEST_TIMEOUT_S` (30 seconds by default). Groq uses the existing
 OpenAI-compatible Chat Completions adapter with JSON Object Mode. NightShift still validates its
-own exact action envelope and does not send native function/tool definitions. **Live status:** offline tests claim no live model behavior, but a controlled synthetic **live C3.2 benchmark** was run (Gemini + Groq only; **not** production, no retries/repair/fallback; **rate-limit-contaminated**; no winner; router not enabled) — see [`docs/BENCHMARK.md`](docs/BENCHMARK.md). Strict `json_schema` is not claimed (Groq schema-v2 rejected, evt-013); **`json_object` is the common validated mode.**
+own exact action envelope and does not send native function/tool definitions. **Live status:** offline tests claim no live model behavior, but a controlled synthetic **live C3.2 benchmark** was run (Gemini + Groq only; **not** production, no retries/repair/fallback; **rate-limit-contaminated**; no winner; router not enabled) â€” see [`docs/BENCHMARK.md`](docs/BENCHMARK.md). Strict `json_schema` is not claimed (Groq schema-v2 rejected, evt-013); **`json_object` is the common validated mode.**
 
 Flash-Lite is the default Gemini model. Override it without changing `.env` by setting `LLM_MODEL`
 in the process environment, for example `$env:LLM_MODEL="gemini-3.5-flash"`. Google describes
